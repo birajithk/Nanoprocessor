@@ -1,0 +1,8 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Nano Processor.srcs/sources_1/imports/new/MUX_2way_3bit.vhd" \
+"../../../../Nano Processor.srcs/sources_1/imports/tri_state_buffer/tri_state_buffer.srcs/sources_1/new/tri_state_buffer.vhd" \
+"../../../../Nano Processor.srcs/sim_1/new/TB_MUX_2way_3bit.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ASUS/Desktop/Nano Processor/Nano Processor/Nano Processor.sim/sim_1/synth/func/xsim/TB_Nano_Processor_func_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module D_FF
+INFO: [VRFC 10-311] analyzing module D_FF_2
+INFO: [VRFC 10-311] analyzing module D_FF_3
+INFO: [VRFC 10-311] analyzing module Nano_Processor
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-311] analyzing module Reg_4_bit
+INFO: [VRFC 10-311] analyzing module Reg_4_bit_0
+INFO: [VRFC 10-311] analyzing module Reg_4_bit_1
+INFO: [VRFC 10-311] analyzing module Reg_bank
+INFO: [VRFC 10-311] analyzing module Slow_Clk
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/ASUS/Desktop/Nano Processor/Nano Processor/Nano Processor.srcs/sim_1/new/TB_Nano_Processor.vhd" into library xil_defaultlib
+INFO: [VRFC 10-307] analyzing entity TB_Nano_Processor
